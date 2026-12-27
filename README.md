@@ -18,8 +18,8 @@ npm install
 npx tsx index.ts          # runs in dry-run mode without any key: watch it fail CLOSED
 ```
 
-Get a free API key at <https://vet402.com/signup> (1,000 lookups/month, no
-card), then:
+Get a free API key at <https://vet402.com/signup> (3,000 keyed calls a month,
+no card), then:
 
 ```bash
 VOUCH_API_KEY=vouch_live_... npx tsx index.ts   # live verdicts
@@ -52,12 +52,12 @@ VOUCH_API_KEY=vouch_live_... npx tsx index.ts   # live verdicts
 
 ## Ecosystem integrations
 
-The same one-liner exists for [LangChain](https://github.com/kzmttkc/vet402/tree/main/examples/langchain-tool),
-[ElizaOS](https://github.com/kzmttkc/vet402/tree/main/examples/elizaos-plugin),
-[solana-agent-kit](https://github.com/kzmttkc/vet402/tree/main/examples/solana-agent-kit-plugin),
-MCP (Claude Desktop / Cursor), and [Python](https://github.com/kzmttkc/vet402/tree/main/packages/python-sdk).
+The same one-liner exists for [LangChain](https://github.com/vet402/vet402/tree/main/examples/langchain-tool),
+[ElizaOS](https://github.com/vet402/vet402/tree/main/examples/elizaos-plugin),
+[solana-agent-kit](https://github.com/vet402/vet402/tree/main/examples/solana-agent-kit-plugin),
+MCP (Claude Desktop / Cursor), and [Python](https://github.com/vet402/vet402/tree/main/packages/python-sdk).
 
 ## License
 
 MIT — see [LICENSE](./LICENSE). The verification layer itself is open source:
-<https://github.com/kzmttkc/vet402>.
+<https://github.com/vet402/vet402>.
